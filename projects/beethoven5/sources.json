@@ -1,0 +1,83 @@
+{
+  "work": {
+    "composer": "贝多芬",
+    "title": "第五交响曲",
+    "number": 5,
+    "opus": "Op.67",
+    "performer": "威廉 富特文格勒",
+    "ensemble": "柏林爱乐乐团",
+    "recording": "1954-05-23"
+  },
+  "edition": "Audite 21.403, RIAS, 1954-05-23, Berlin, Titania-Palast",
+  "edition_url": "https://audite.de/media/file/00/06/86/Press-kit-Furtwaengler-LP-Box-audite-87101.pdf",
+  "external_files": [
+    {
+      "kind": "audio",
+      "movement": "m1",
+      "path": "materials/audio/RIAS1954-m1.flac",
+      "rate": 48000,
+      "channels": 2,
+      "bits": 24,
+      "samples": 24190923,
+      "sha256_s32le": "cda6729324b4bb1e1c7b0120d863092a84d62888d46ae57e71fb83ba4b715127"
+    },
+    {
+      "kind": "audio",
+      "movement": "m2",
+      "path": "materials/audio/RIAS1954-m2.flac",
+      "rate": 48000,
+      "channels": 2,
+      "bits": 24,
+      "samples": 32073483,
+      "sha256_s32le": "33db42e4e33974f4c8025f5fba22cbc3c0a2367f19b89f13529d9fbaa2287189"
+    },
+    {
+      "kind": "audio",
+      "movement": "m3",
+      "path": "materials/audio/RIAS1954-m3.flac",
+      "rate": 48000,
+      "channels": 2,
+      "bits": 24,
+      "samples": 17817821,
+      "sha256_s32le": "4d10d36c7d24f83998705028963cf546cf91ee0e7eaad13eb86cf15c3a6019f6"
+    },
+    {
+      "kind": "audio",
+      "movement": "m4",
+      "path": "materials/audio/RIAS1954-m4.flac",
+      "rate": 48000,
+      "channels": 2,
+      "bits": 24,
+      "samples": 25508556,
+      "sha256_s32le": "4385fdbf04852b6c2b9f76644d43ccb6c1f7ebe767e0e90a4c19bfce23b5c134"
+    }
+  ],
+  "score": {
+    "corpus": "OpenScore Orchestra, Hauptstimme",
+    "revision": "9309b15c44b8e1e8c5ebce5b88173a16f72dd243",
+    "rights": "Score: CC0 1.0 Universal; Annotations: CC-By-SA",
+    "source": "IMSLP #575952",
+    "files": [
+      {
+        "movement": 1,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67/1/Beethoven_Op.67_1.mxl",
+        "sha256": "62b72bb1ab6ea50f6ed6ba4be990164722f720b85b7148e033f754a8b34906e2"
+      },
+      {
+        "movement": 2,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67/2/Beethoven_Op.67_2.mxl",
+        "sha256": "df4391c2395295f6ab8c6154bf00c2c3407f2d1cb1a2180e2dd87cf7472e039f"
+      },
+      {
+        "movement": 3,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67/3/Beethoven_Op.67_3.mxl",
+        "sha256": "af08083c5ce61850e8fbf81672b3ccadb0d81f5038fc70a099309419dca55c02"
+      },
+      {
+        "movement": 4,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67/4/Beethoven_Op.67_4.mxl",
+        "sha256": "b49228260678d8094c66a8a4ecb10aa446434a777f77a95cbda070e2b0df9060"
+      }
+    ]
+  }
+}

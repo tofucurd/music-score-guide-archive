@@ -33,3 +33,9 @@ Rubber Band、libsndfile、FFmpeg、PyAV、librsvg 和 ImageMagick 均由使用�
 ## 贝九第四乐章速度移植
 
 封面使用本期制作的双指挥插画图层。随附的 Tempo Finale Heavy 是思源黑体 SC Heavy 的改名子集，沿用 SIL Open Font License 1.1，见[第四乐章字体许可](projects/recording-transplant/beethoven9-m4/cover/OFL.txt)。思源宋体使用仓库内附的字体及许可。富特文格勒与滕斯泰特的录音权利由各权利人保留。
+
+## 贝多芬第五交响曲
+
+谱源为 [OpenScore Orchestra 在 Hauptstimme 的固定版本](https://github.com/MarkGotham/Hauptstimme/tree/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67)，底本为 IMSLP #575952。上游将乐谱标为 CC0 1.0，分析标注另列 CC BY-SA。冻结谱面移除了分析歌词，未打包上游标注数据库或原始 MusicXML。四份源谱的下载地址和指纹见[贝五来源记录](projects/beethoven5/sources.json)。
+
+刻谱 SVG 使用 [Verovio 的 Leipzig 音乐字体](https://github.com/rism-digital/verovio/blob/develop/fonts/README.md)，附 [SIL Open Font License 1.1](projects/beethoven5/LEIPZIG-OFL.txt)。RIAS 录音由使用者自行提供，本仓库不提供录音或由其制作的媒体。

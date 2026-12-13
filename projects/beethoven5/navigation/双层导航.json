@@ -1,0 +1,776 @@
+[
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "开篇动机",
+    "measure": "1",
+    "seconds": 0.0,
+    "stamp": "00:00.000",
+    "global_sample": 0
+  },
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "主部主题",
+    "measure": "6 (+0.5)",
+    "seconds": 13.337,
+    "stamp": "00:13.337",
+    "global_sample": 640176
+  },
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "主部延展与转调",
+    "measure": "22 (+0.5)",
+    "seconds": 28.674,
+    "stamp": "00:28.674",
+    "global_sample": 1376352
+  },
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "圆号引句",
+    "measure": "59 (+0.5)",
+    "seconds": 55.1894375,
+    "stamp": "00:55.189",
+    "global_sample": 2649093
+  },
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "副部主题",
+    "measure": "63",
+    "seconds": 58.095375,
+    "stamp": "00:58.095",
+    "global_sample": 2788578
+  },
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "终止扩展",
+    "measure": "94",
+    "seconds": 79.943375,
+    "stamp": "01:19.943",
+    "global_sample": 3837282
+  },
+  {
+    "movement": 1,
+    "section": "呈示部",
+    "subsection": "结束部",
+    "measure": "110 (+0.5)",
+    "seconds": 90.76008333333333,
+    "stamp": "01:30.760",
+    "global_sample": 4356484
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "开篇动机",
+    "measure": "1 第二次",
+    "seconds": 101.26545833333333,
+    "stamp": "01:41.265",
+    "global_sample": 4860742
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "主部主题",
+    "measure": "6 (+0.5) 第二次",
+    "seconds": 112.189,
+    "stamp": "01:52.189",
+    "global_sample": 5385072
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "主部延展与转调",
+    "measure": "22 (+0.5) 第二次",
+    "seconds": 127.368,
+    "stamp": "02:07.368",
+    "global_sample": 6113664
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "圆号引句",
+    "measure": "59 (+0.5) 第二次",
+    "seconds": 153.98327083333334,
+    "stamp": "02:33.983",
+    "global_sample": 7391197
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "副部主题",
+    "measure": "63 第二次",
+    "seconds": 156.90402083333333,
+    "stamp": "02:36.904",
+    "global_sample": 7531393
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "终止扩展",
+    "measure": "94 第二次",
+    "seconds": 178.7764375,
+    "stamp": "02:58.776",
+    "global_sample": 8581269
+  },
+  {
+    "movement": 1,
+    "section": "呈示部反复",
+    "subsection": "结束部",
+    "measure": "110 (+0.5) 第二次",
+    "seconds": 189.6456875,
+    "stamp": "03:09.646",
+    "global_sample": 9102993
+  },
+  {
+    "movement": 1,
+    "section": "展开部",
+    "subsection": "主部动机展开",
+    "measure": "125",
+    "seconds": 199.95008333333334,
+    "stamp": "03:19.950",
+    "global_sample": 9597604
+  },
+  {
+    "movement": 1,
+    "section": "展开部",
+    "subsection": "号角动机模进",
+    "measure": "179 (+0.5)",
+    "seconds": 239.42654166666668,
+    "stamp": "03:59.427",
+    "global_sample": 11492474
+  },
+  {
+    "movement": 1,
+    "section": "展开部",
+    "subsection": "动机片段交替",
+    "measure": "196",
+    "seconds": 250.49966666666666,
+    "stamp": "04:10.500",
+    "global_sample": 12023984
+  },
+  {
+    "movement": 1,
+    "section": "展开部",
+    "subsection": "再现准备",
+    "measure": "240 (+0.5)",
+    "seconds": 284.53327083333335,
+    "stamp": "04:44.533",
+    "global_sample": 13657597
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "开篇动机回归",
+    "measure": "248 (+0.5)",
+    "seconds": 290.526,
+    "stamp": "04:50.526",
+    "global_sample": 13945248
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "主部主题",
+    "measure": "253 (+0.5)",
+    "seconds": 301.658,
+    "stamp": "05:01.658",
+    "global_sample": 14479584
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "双簧管华彩",
+    "measure": "268 (+2)",
+    "seconds": 317.438,
+    "stamp": "05:17.438",
+    "global_sample": 15237024
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "主部延展",
+    "measure": "269 (+0.5)",
+    "seconds": 328.584,
+    "stamp": "05:28.584",
+    "global_sample": 15772032
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "号角引句",
+    "measure": "303 (+0.5)",
+    "seconds": 350.6525208333333,
+    "stamp": "05:50.653",
+    "global_sample": 16831321
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "副部主题",
+    "measure": "307",
+    "seconds": 353.5674583333333,
+    "stamp": "05:53.567",
+    "global_sample": 16971238
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "终止扩展",
+    "measure": "346",
+    "seconds": 380.57354166666664,
+    "stamp": "06:20.574",
+    "global_sample": 18267530
+  },
+  {
+    "movement": 1,
+    "section": "再现部",
+    "subsection": "结束部",
+    "measure": "362 (+0.5)",
+    "seconds": 391.6406875,
+    "stamp": "06:31.641",
+    "global_sample": 18798753
+  },
+  {
+    "movement": 1,
+    "section": "尾声",
+    "subsection": "主部动机再展开",
+    "measure": "374",
+    "seconds": 399.4008958333333,
+    "stamp": "06:39.401",
+    "global_sample": 19171243
+  },
+  {
+    "movement": 1,
+    "section": "尾声",
+    "subsection": "号角动机回归",
+    "measure": "398 (+0.5)",
+    "seconds": 415.68527083333333,
+    "stamp": "06:55.685",
+    "global_sample": 19952893
+  },
+  {
+    "movement": 1,
+    "section": "尾声",
+    "subsection": "新动机与推进",
+    "measure": "423",
+    "seconds": 431.7525625,
+    "stamp": "07:11.753",
+    "global_sample": 20724123
+  },
+  {
+    "movement": 1,
+    "section": "尾声",
+    "subsection": "开篇动机与收束",
+    "measure": "478 (+0.5)",
+    "seconds": 467.886,
+    "stamp": "07:47.886",
+    "global_sample": 22458528
+  },
+  {
+    "movement": 2,
+    "section": "双主题呈示",
+    "subsection": "第一主题",
+    "measure": "0",
+    "seconds": 506.6275625,
+    "stamp": "08:26.628",
+    "global_sample": 24318123
+  },
+  {
+    "movement": 2,
+    "section": "双主题呈示",
+    "subsection": "第二主题",
+    "measure": "22 (+1)",
+    "seconds": 572.4463125,
+    "stamp": "09:32.446",
+    "global_sample": 27477423
+  },
+  {
+    "movement": 2,
+    "section": "双主题呈示",
+    "subsection": "C 大调进行曲",
+    "measure": "31 (+1)",
+    "seconds": 598.976625,
+    "stamp": "09:58.977",
+    "global_sample": 28750878
+  },
+  {
+    "movement": 2,
+    "section": "双主题呈示",
+    "subsection": "回转过渡",
+    "measure": "39",
+    "seconds": 618.5076458333333,
+    "stamp": "10:18.508",
+    "global_sample": 29688367
+  },
+  {
+    "movement": 2,
+    "section": "第一轮变奏",
+    "subsection": "第一主题变奏",
+    "measure": "49 (+1)",
+    "seconds": 647.6327291666666,
+    "stamp": "10:47.633",
+    "global_sample": 31086371
+  },
+  {
+    "movement": 2,
+    "section": "第一轮变奏",
+    "subsection": "第二主题变奏",
+    "measure": "71 (+1)",
+    "seconds": 706.05825,
+    "stamp": "11:46.058",
+    "global_sample": 33890796
+  },
+  {
+    "movement": 2,
+    "section": "第一轮变奏",
+    "subsection": "进行曲变奏",
+    "measure": "80 (+1)",
+    "seconds": 730.9721875,
+    "stamp": "12:10.972",
+    "global_sample": 35086665
+  },
+  {
+    "movement": 2,
+    "section": "第一轮变奏",
+    "subsection": "回转过渡",
+    "measure": "88",
+    "seconds": 750.5118125,
+    "stamp": "12:30.512",
+    "global_sample": 36024567
+  },
+  {
+    "movement": 2,
+    "section": "第二轮变奏",
+    "subsection": "第一主题变奏",
+    "measure": "98 (+1)",
+    "seconds": 779.2057708333333,
+    "stamp": "12:59.206",
+    "global_sample": 37401877
+  },
+  {
+    "movement": 2,
+    "section": "第二轮变奏",
+    "subsection": "第一插部",
+    "measure": "123 (+1)",
+    "seconds": 849.2695625,
+    "stamp": "14:09.270",
+    "global_sample": 40764939
+  },
+  {
+    "movement": 2,
+    "section": "第二轮变奏",
+    "subsection": "进行曲回归",
+    "measure": "147 (+1)",
+    "seconds": 906.9575625,
+    "stamp": "15:06.958",
+    "global_sample": 43533963
+  },
+  {
+    "movement": 2,
+    "section": "第二轮变奏",
+    "subsection": "过渡",
+    "measure": "157 (+1)",
+    "seconds": 932.4478958333333,
+    "stamp": "15:32.448",
+    "global_sample": 44757499
+  },
+  {
+    "movement": 2,
+    "section": "第一主题回归",
+    "subsection": "降 A 小调变奏",
+    "measure": "166 (+1)",
+    "seconds": 956.06225,
+    "stamp": "15:56.062",
+    "global_sample": 45890988
+  },
+  {
+    "movement": 2,
+    "section": "第一主题回归",
+    "subsection": "第二插部",
+    "measure": "176 (+1)",
+    "seconds": 980.8174791666667,
+    "stamp": "16:20.817",
+    "global_sample": 47079239
+  },
+  {
+    "movement": 2,
+    "section": "第一主题回归",
+    "subsection": "降 A 大调回归",
+    "measure": "185",
+    "seconds": 1000.117,
+    "stamp": "16:40.117",
+    "global_sample": 48005616
+  },
+  {
+    "movement": 2,
+    "section": "尾声",
+    "subsection": "加速段",
+    "measure": "204 (+1)",
+    "seconds": 1053.61025,
+    "stamp": "17:33.610",
+    "global_sample": 50573292
+  },
+  {
+    "movement": 2,
+    "section": "尾声",
+    "subsection": "原速回归",
+    "measure": "218 (+0.5)",
+    "seconds": 1079.7900833333333,
+    "stamp": "17:59.790",
+    "global_sample": 51829924
+  },
+  {
+    "movement": 2,
+    "section": "尾声",
+    "subsection": "第一主题与收束",
+    "measure": "229 (+1)",
+    "seconds": 1118.7749166666667,
+    "stamp": "18:38.775",
+    "global_sample": 53701196
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲",
+    "subsection": "低弦主题",
+    "measure": "0",
+    "seconds": 1174.825125,
+    "stamp": "19:34.825",
+    "global_sample": 56391606
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲",
+    "subsection": "圆号主题",
+    "measure": "19",
+    "seconds": 1204.176125,
+    "stamp": "20:04.176",
+    "global_sample": 57800454
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲",
+    "subsection": "低弦主题移调",
+    "measure": "45",
+    "seconds": 1225.165,
+    "stamp": "20:25.165",
+    "global_sample": 58807920
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲",
+    "subsection": "圆号主题合奏",
+    "measure": "71",
+    "seconds": 1251.2578333333333,
+    "stamp": "20:51.258",
+    "global_sample": 60060376
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲",
+    "subsection": "两主题结合",
+    "measure": "97",
+    "seconds": 1271.4960208333334,
+    "stamp": "21:11.496",
+    "global_sample": 61031809
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲",
+    "subsection": "结束主题",
+    "measure": "114 第三拍",
+    "seconds": 1285.6966875,
+    "stamp": "21:25.697",
+    "global_sample": 61713441
+  },
+  {
+    "movement": 3,
+    "section": "三声中部",
+    "subsection": "赋格段",
+    "measure": "140 第三拍",
+    "seconds": 1306.351125,
+    "stamp": "21:46.351",
+    "global_sample": 62704854
+  },
+  {
+    "movement": 3,
+    "section": "三声中部",
+    "subsection": "赋格段反复",
+    "measure": "140 第三拍",
+    "seconds": 1322.479125,
+    "stamp": "22:02.479",
+    "global_sample": 63478998
+  },
+  {
+    "movement": 3,
+    "section": "三声中部",
+    "subsection": "主题再入",
+    "measure": "161 第三拍",
+    "seconds": 1339.337375,
+    "stamp": "22:19.337",
+    "global_sample": 64288194
+  },
+  {
+    "movement": 3,
+    "section": "三声中部",
+    "subsection": "变奏与消解",
+    "measure": "197 第三拍",
+    "seconds": 1369.0397083333332,
+    "stamp": "22:49.040",
+    "global_sample": 65713906
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲再现",
+    "subsection": "低弦主题",
+    "measure": "235 第三拍",
+    "seconds": 1405.7486875,
+    "stamp": "23:25.749",
+    "global_sample": 67475937
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲再现",
+    "subsection": "木管与拨弦",
+    "measure": "255",
+    "seconds": 1433.857125,
+    "stamp": "23:53.857",
+    "global_sample": 68825142
+  },
+  {
+    "movement": 3,
+    "section": "谐谑曲再现",
+    "subsection": "结束段",
+    "measure": "280 第三拍",
+    "seconds": 1456.4354166666667,
+    "stamp": "24:16.435",
+    "global_sample": 69908900
+  },
+  {
+    "movement": 3,
+    "section": "通向终乐章",
+    "subsection": "定音鼓节奏",
+    "measure": "324",
+    "seconds": 1495.267125,
+    "stamp": "24:55.267",
+    "global_sample": 71772822
+  },
+  {
+    "movement": 3,
+    "section": "通向终乐章",
+    "subsection": "小提琴上行",
+    "measure": "339",
+    "seconds": 1510.504125,
+    "stamp": "25:10.504",
+    "global_sample": 72504198
+  },
+  {
+    "movement": 3,
+    "section": "通向终乐章",
+    "subsection": "乐队渐强",
+    "measure": "366",
+    "seconds": 1537.033125,
+    "stamp": "25:37.033",
+    "global_sample": 73777590
+  },
+  {
+    "movement": 4,
+    "section": "呈示部",
+    "subsection": "进行曲主题",
+    "measure": "1",
+    "seconds": 1546.5107291666666,
+    "stamp": "25:46.511",
+    "global_sample": 74232515
+  },
+  {
+    "movement": 4,
+    "section": "呈示部",
+    "subsection": "圆号与木管",
+    "measure": "26",
+    "seconds": 1587.6367291666666,
+    "stamp": "26:27.637",
+    "global_sample": 76206563
+  },
+  {
+    "movement": 4,
+    "section": "呈示部",
+    "subsection": "连接部",
+    "measure": "34",
+    "seconds": 1601.1377291666668,
+    "stamp": "26:41.138",
+    "global_sample": 76854611
+  },
+  {
+    "movement": 4,
+    "section": "呈示部",
+    "subsection": "副部主题",
+    "measure": "44 第四拍",
+    "seconds": 1617.0663125,
+    "stamp": "26:57.066",
+    "global_sample": 77619183
+  },
+  {
+    "movement": 4,
+    "section": "呈示部",
+    "subsection": "结束主题",
+    "measure": "64",
+    "seconds": 1645.7404791666668,
+    "stamp": "27:25.740",
+    "global_sample": 78995543
+  },
+  {
+    "movement": 4,
+    "section": "展开部",
+    "subsection": "展开引入",
+    "measure": "86",
+    "seconds": 1676.4437291666666,
+    "stamp": "27:56.444",
+    "global_sample": 80469299
+  },
+  {
+    "movement": 4,
+    "section": "展开部",
+    "subsection": "副部展开",
+    "measure": "90",
+    "seconds": 1681.6398125,
+    "stamp": "28:01.640",
+    "global_sample": 80718711
+  },
+  {
+    "movement": 4,
+    "section": "展开部",
+    "subsection": "属音准备",
+    "measure": "132",
+    "seconds": 1740.86275,
+    "stamp": "29:00.863",
+    "global_sample": 83561412
+  },
+  {
+    "movement": 4,
+    "section": "谐谑曲回忆",
+    "subsection": "三拍子回归",
+    "measure": "153",
+    "seconds": 1769.4757291666667,
+    "stamp": "29:29.476",
+    "global_sample": 84934835
+  },
+  {
+    "movement": 4,
+    "section": "谐谑曲回忆",
+    "subsection": "谐谑曲主题",
+    "measure": "160",
+    "seconds": 1775.3467291666666,
+    "stamp": "29:35.347",
+    "global_sample": 85216643
+  },
+  {
+    "movement": 4,
+    "section": "谐谑曲回忆",
+    "subsection": "再过渡",
+    "measure": "184",
+    "seconds": 1793.8888125,
+    "stamp": "29:53.889",
+    "global_sample": 86106663
+  },
+  {
+    "movement": 4,
+    "section": "再现部",
+    "subsection": "进行曲主题",
+    "measure": "207",
+    "seconds": 1811.1594791666666,
+    "stamp": "30:11.159",
+    "global_sample": 86935655
+  },
+  {
+    "movement": 4,
+    "section": "再现部",
+    "subsection": "圆号与木管",
+    "measure": "232",
+    "seconds": 1848.401,
+    "stamp": "30:48.401",
+    "global_sample": 88723248
+  },
+  {
+    "movement": 4,
+    "section": "再现部",
+    "subsection": "连接部",
+    "measure": "240",
+    "seconds": 1860.3383541666667,
+    "stamp": "31:00.338",
+    "global_sample": 89296241
+  },
+  {
+    "movement": 4,
+    "section": "再现部",
+    "subsection": "副部主题",
+    "measure": "253 第四拍",
+    "seconds": 1879.4327083333333,
+    "stamp": "31:19.433",
+    "global_sample": 90212770
+  },
+  {
+    "movement": 4,
+    "section": "再现部",
+    "subsection": "结束主题",
+    "measure": "273",
+    "seconds": 1906.5449791666667,
+    "stamp": "31:46.545",
+    "global_sample": 91514159
+  },
+  {
+    "movement": 4,
+    "section": "尾声",
+    "subsection": "副部再展开",
+    "measure": "294 第四拍",
+    "seconds": 1935.9013958333333,
+    "stamp": "32:15.901",
+    "global_sample": 92923267
+  },
+  {
+    "movement": 4,
+    "section": "尾声",
+    "subsection": "管乐主题展开",
+    "measure": "317 第四拍",
+    "seconds": 1965.7493333333334,
+    "stamp": "32:45.749",
+    "global_sample": 94355968
+  },
+  {
+    "movement": 4,
+    "section": "尾声",
+    "subsection": "渐快",
+    "measure": "353",
+    "seconds": 2010.7608958333333,
+    "stamp": "33:30.761",
+    "global_sample": 96516523
+  },
+  {
+    "movement": 4,
+    "section": "尾声",
+    "subsection": "急板",
+    "measure": "362",
+    "seconds": 2018.3019375,
+    "stamp": "33:38.302",
+    "global_sample": 96878493
+  },
+  {
+    "movement": 4,
+    "section": "尾声",
+    "subsection": "主部动机",
+    "measure": "390",
+    "seconds": 2034.8977291666667,
+    "stamp": "33:54.898",
+    "global_sample": 97675091
+  },
+  {
+    "movement": 4,
+    "section": "尾声",
+    "subsection": "主和弦延展",
+    "measure": "416",
+    "seconds": 2049.3937291666666,
+    "stamp": "34:09.394",
+    "global_sample": 98370899
+  }
+]

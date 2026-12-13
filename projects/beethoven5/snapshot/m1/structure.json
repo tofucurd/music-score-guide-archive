@@ -1,0 +1,543 @@
+{
+  "reviewed": true,
+  "sections": [
+    {
+      "label": "呈示部",
+      "start_q": 0.0,
+      "end_q": 248.0,
+      "short_label": "呈示部",
+      "children": [
+        {
+          "label": "开篇动机",
+          "start_q": 0.0,
+          "end_q": 10.5,
+          "short_label": "开篇动机",
+          "measure": "1"
+        },
+        {
+          "label": "主部主题",
+          "start_q": 10.5,
+          "end_q": 42.5,
+          "short_label": "主部主题",
+          "measure": "6 (+0.5)"
+        },
+        {
+          "label": "主部延展与转调",
+          "start_q": 42.5,
+          "end_q": 116.5,
+          "short_label": "主部延展",
+          "measure": "22 (+0.5)"
+        },
+        {
+          "label": "圆号引句",
+          "start_q": 116.5,
+          "end_q": 124.0,
+          "short_label": "圆号引句",
+          "measure": "59 (+0.5)"
+        },
+        {
+          "label": "副部主题",
+          "start_q": 124.0,
+          "end_q": 186.0,
+          "short_label": "副部主题",
+          "measure": "63"
+        },
+        {
+          "label": "终止扩展",
+          "start_q": 186.0,
+          "end_q": 218.5,
+          "short_label": "终止",
+          "measure": "94"
+        },
+        {
+          "label": "结束部",
+          "start_q": 218.5,
+          "end_q": 248.0,
+          "short_label": "结束部",
+          "measure": "110 (+0.5)"
+        }
+      ]
+    },
+    {
+      "label": "呈示部反复",
+      "start_q": 248.0,
+      "end_q": 496.0,
+      "short_label": "反复",
+      "children": [
+        {
+          "label": "开篇动机",
+          "start_q": 248.0,
+          "end_q": 258.5,
+          "short_label": "开篇动机",
+          "measure": "1 第二次"
+        },
+        {
+          "label": "主部主题",
+          "start_q": 258.5,
+          "end_q": 290.5,
+          "short_label": "主部主题",
+          "measure": "6 (+0.5) 第二次"
+        },
+        {
+          "label": "主部延展与转调",
+          "start_q": 290.5,
+          "end_q": 364.5,
+          "short_label": "主部延展",
+          "measure": "22 (+0.5) 第二次"
+        },
+        {
+          "label": "圆号引句",
+          "start_q": 364.5,
+          "end_q": 372.0,
+          "short_label": "圆号引句",
+          "measure": "59 (+0.5) 第二次"
+        },
+        {
+          "label": "副部主题",
+          "start_q": 372.0,
+          "end_q": 434.0,
+          "short_label": "副部主题",
+          "measure": "63 第二次"
+        },
+        {
+          "label": "终止扩展",
+          "start_q": 434.0,
+          "end_q": 466.5,
+          "short_label": "终止",
+          "measure": "94 第二次"
+        },
+        {
+          "label": "结束部",
+          "start_q": 466.5,
+          "end_q": 496.0,
+          "short_label": "结束部",
+          "measure": "110 (+0.5) 第二次"
+        }
+      ]
+    },
+    {
+      "label": "展开部",
+      "start_q": 496.0,
+      "end_q": 742.5,
+      "short_label": "展开部",
+      "children": [
+        {
+          "label": "主部动机展开",
+          "start_q": 496.0,
+          "end_q": 604.5,
+          "short_label": "主部动机展开",
+          "measure": "125"
+        },
+        {
+          "label": "号角动机模进",
+          "start_q": 604.5,
+          "end_q": 638.0,
+          "short_label": "模进",
+          "measure": "179 (+0.5)"
+        },
+        {
+          "label": "动机片段交替",
+          "start_q": 638.0,
+          "end_q": 726.5,
+          "short_label": "交替",
+          "measure": "196"
+        },
+        {
+          "label": "再现准备",
+          "start_q": 726.5,
+          "end_q": 742.5,
+          "short_label": "准备",
+          "measure": "240 (+0.5)"
+        }
+      ]
+    },
+    {
+      "label": "再现部",
+      "start_q": 742.5,
+      "end_q": 1002.0,
+      "short_label": "再现部",
+      "children": [
+        {
+          "label": "开篇动机回归",
+          "start_q": 742.5,
+          "end_q": 752.5,
+          "short_label": "动机回归",
+          "measure": "248 (+0.5)"
+        },
+        {
+          "label": "主部主题",
+          "start_q": 752.5,
+          "end_q": 784.0,
+          "short_label": "主部主题",
+          "measure": "253 (+0.5)"
+        },
+        {
+          "label": "双簧管华彩",
+          "start_q": 784.0,
+          "end_q": 792.5,
+          "short_label": "华彩",
+          "measure": "268 (+2)"
+        },
+        {
+          "label": "主部延展",
+          "start_q": 792.5,
+          "end_q": 860.5,
+          "short_label": "主部延展",
+          "measure": "269 (+0.5)"
+        },
+        {
+          "label": "号角引句",
+          "start_q": 860.5,
+          "end_q": 868.0,
+          "short_label": "号角引句",
+          "measure": "303 (+0.5)"
+        },
+        {
+          "label": "副部主题",
+          "start_q": 868.0,
+          "end_q": 946.0,
+          "short_label": "副部主题",
+          "measure": "307"
+        },
+        {
+          "label": "终止扩展",
+          "start_q": 946.0,
+          "end_q": 978.5,
+          "short_label": "终止",
+          "measure": "346"
+        },
+        {
+          "label": "结束部",
+          "start_q": 978.5,
+          "end_q": 1002.0,
+          "short_label": "结束部",
+          "measure": "362 (+0.5)"
+        }
+      ]
+    },
+    {
+      "label": "尾声",
+      "start_q": 1002.0,
+      "end_q": 1260.0,
+      "short_label": "尾声",
+      "children": [
+        {
+          "label": "主部动机再展开",
+          "start_q": 1002.0,
+          "end_q": 1050.5,
+          "short_label": "再展开",
+          "measure": "374"
+        },
+        {
+          "label": "号角动机回归",
+          "start_q": 1050.5,
+          "end_q": 1100.0,
+          "short_label": "号角动机回归",
+          "measure": "398 (+0.5)"
+        },
+        {
+          "label": "新动机与推进",
+          "start_q": 1100.0,
+          "end_q": 1210.5,
+          "short_label": "新动机与推进",
+          "measure": "423"
+        },
+        {
+          "label": "开篇动机与收束",
+          "start_q": 1210.5,
+          "end_q": 1260.0,
+          "short_label": "收束",
+          "measure": "478 (+0.5)"
+        }
+      ]
+    }
+  ],
+  "cohort_sections": [
+    {
+      "start_q": 0.0,
+      "end_q": 10.5
+    },
+    {
+      "start_q": 10.5,
+      "end_q": 34.0
+    },
+    {
+      "start_q": 34.0,
+      "end_q": 42.5
+    },
+    {
+      "start_q": 42.5,
+      "end_q": 56.0
+    },
+    {
+      "start_q": 56.0,
+      "end_q": 76.0
+    },
+    {
+      "start_q": 76.0,
+      "end_q": 96.0
+    },
+    {
+      "start_q": 96.0,
+      "end_q": 116.5
+    },
+    {
+      "start_q": 116.5,
+      "end_q": 124.0
+    },
+    {
+      "start_q": 124.0,
+      "end_q": 144.0
+    },
+    {
+      "start_q": 144.0,
+      "end_q": 166.0
+    },
+    {
+      "start_q": 166.0,
+      "end_q": 186.0
+    },
+    {
+      "start_q": 186.0,
+      "end_q": 218.5
+    },
+    {
+      "start_q": 218.5,
+      "end_q": 248.0
+    },
+    {
+      "start_q": 248.0,
+      "end_q": 258.5
+    },
+    {
+      "start_q": 258.5,
+      "end_q": 280.0
+    },
+    {
+      "start_q": 280.0,
+      "end_q": 290.5
+    },
+    {
+      "start_q": 290.5,
+      "end_q": 304.0
+    },
+    {
+      "start_q": 304.0,
+      "end_q": 324.0
+    },
+    {
+      "start_q": 324.0,
+      "end_q": 344.0
+    },
+    {
+      "start_q": 344.0,
+      "end_q": 364.5
+    },
+    {
+      "start_q": 364.5,
+      "end_q": 372.0
+    },
+    {
+      "start_q": 372.0,
+      "end_q": 392.0
+    },
+    {
+      "start_q": 392.0,
+      "end_q": 412.0
+    },
+    {
+      "start_q": 412.0,
+      "end_q": 434.0
+    },
+    {
+      "start_q": 434.0,
+      "end_q": 466.5
+    },
+    {
+      "start_q": 466.5,
+      "end_q": 496.0
+    },
+    {
+      "start_q": 496.0,
+      "end_q": 508.0
+    },
+    {
+      "start_q": 508.0,
+      "end_q": 532.0
+    },
+    {
+      "start_q": 532.0,
+      "end_q": 556.0
+    },
+    {
+      "start_q": 556.0,
+      "end_q": 580.0
+    },
+    {
+      "start_q": 580.0,
+      "end_q": 604.5
+    },
+    {
+      "start_q": 604.5,
+      "end_q": 638.0
+    },
+    {
+      "start_q": 638.0,
+      "end_q": 656.0
+    },
+    {
+      "start_q": 656.0,
+      "end_q": 674.0
+    },
+    {
+      "start_q": 674.0,
+      "end_q": 692.0
+    },
+    {
+      "start_q": 692.0,
+      "end_q": 710.0
+    },
+    {
+      "start_q": 710.0,
+      "end_q": 726.5
+    },
+    {
+      "start_q": 726.5,
+      "end_q": 742.5
+    },
+    {
+      "start_q": 742.5,
+      "end_q": 752.5
+    },
+    {
+      "start_q": 752.5,
+      "end_q": 774.0
+    },
+    {
+      "start_q": 774.0,
+      "end_q": 814.0
+    },
+    {
+      "start_q": 814.0,
+      "end_q": 838.0
+    },
+    {
+      "start_q": 838.0,
+      "end_q": 860.5
+    },
+    {
+      "start_q": 860.5,
+      "end_q": 868.0
+    },
+    {
+      "start_q": 868.0,
+      "end_q": 888.0
+    },
+    {
+      "start_q": 888.0,
+      "end_q": 906.0
+    },
+    {
+      "start_q": 906.0,
+      "end_q": 926.0
+    },
+    {
+      "start_q": 926.0,
+      "end_q": 946.0
+    },
+    {
+      "start_q": 946.0,
+      "end_q": 978.5
+    },
+    {
+      "start_q": 978.5,
+      "end_q": 1002.0
+    },
+    {
+      "start_q": 1002.0,
+      "end_q": 1026.0
+    },
+    {
+      "start_q": 1026.0,
+      "end_q": 1050.5
+    },
+    {
+      "start_q": 1050.5,
+      "end_q": 1074.0
+    },
+    {
+      "start_q": 1074.0,
+      "end_q": 1100.0
+    },
+    {
+      "start_q": 1100.0,
+      "end_q": 1122.0
+    },
+    {
+      "start_q": 1122.0,
+      "end_q": 1144.0
+    },
+    {
+      "start_q": 1144.0,
+      "end_q": 1168.0
+    },
+    {
+      "start_q": 1168.0,
+      "end_q": 1190.0
+    },
+    {
+      "start_q": 1190.0,
+      "end_q": 1210.5
+    },
+    {
+      "start_q": 1210.5,
+      "end_q": 1216.0
+    },
+    {
+      "start_q": 1216.0,
+      "end_q": 1224.0
+    },
+    {
+      "start_q": 1224.0,
+      "end_q": 1244.0
+    },
+    {
+      "start_q": 1244.0,
+      "end_q": 1258.0
+    },
+    {
+      "start_q": 1258.0,
+      "end_q": 1260.0
+    }
+  ],
+  "source": "research/form-12.md",
+  "printed_numbering": "scholarly measure numbering; performed anacrusis and alternate endings included",
+  "staff_families": [
+    [
+      "P1:1",
+      "P2:1",
+      "P3:1",
+      "P4:1",
+      "P5:1",
+      "P6:1",
+      "P7:1",
+      "P8:1"
+    ],
+    [
+      "P9:1",
+      "P10:1",
+      "P11:1",
+      "P12:1"
+    ],
+    [
+      "P13:1"
+    ],
+    [
+      "P14:1",
+      "P15:1",
+      "P16:1",
+      "P17:1",
+      "P18:1"
+    ]
+  ]
+}

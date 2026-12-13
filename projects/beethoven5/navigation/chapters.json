@@ -1,0 +1,29 @@
+{
+  "sample_rate": 48000,
+  "chapters": [
+    {
+      "id": "m1",
+      "title": "I  Allegro con brio",
+      "start_sample": 0,
+      "end_sample": 24318123
+    },
+    {
+      "id": "m2",
+      "title": "II  Andante con moto",
+      "start_sample": 24318123,
+      "end_sample": 56391606
+    },
+    {
+      "id": "m3",
+      "title": "III  Allegro",
+      "start_sample": 56391606,
+      "end_sample": 74232515
+    },
+    {
+      "id": "m4",
+      "title": "IV  Allegro",
+      "start_sample": 74232515,
+      "end_sample": 99717983
+    }
+  ]
+}

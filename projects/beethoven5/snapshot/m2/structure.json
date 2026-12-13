@@ -1,0 +1,559 @@
+{
+  "reviewed": true,
+  "sections": [
+    {
+      "label": "双主题呈示",
+      "start_q": 0.0,
+      "end_q": 73.5,
+      "short_label": "主题呈示",
+      "children": [
+        {
+          "label": "第一主题",
+          "start_q": 0.0,
+          "end_q": 33.0,
+          "short_label": "第一主题",
+          "measure": "0"
+        },
+        {
+          "label": "第二主题",
+          "start_q": 33.0,
+          "end_q": 46.5,
+          "short_label": "第二主题",
+          "measure": "22 (+1)"
+        },
+        {
+          "label": "C 大调进行曲",
+          "start_q": 46.5,
+          "end_q": 57.5,
+          "short_label": "C 大调进行曲",
+          "measure": "31 (+1)"
+        },
+        {
+          "label": "回转过渡",
+          "start_q": 57.5,
+          "end_q": 73.5,
+          "short_label": "过渡",
+          "measure": "39"
+        }
+      ]
+    },
+    {
+      "label": "第一轮变奏",
+      "start_q": 73.5,
+      "end_q": 147.0,
+      "short_label": "第一轮变奏",
+      "children": [
+        {
+          "label": "第一主题变奏",
+          "start_q": 73.5,
+          "end_q": 106.5,
+          "short_label": "第一主题",
+          "measure": "49 (+1)"
+        },
+        {
+          "label": "第二主题变奏",
+          "start_q": 106.5,
+          "end_q": 120.0,
+          "short_label": "第二主题",
+          "measure": "71 (+1)"
+        },
+        {
+          "label": "进行曲变奏",
+          "start_q": 120.0,
+          "end_q": 131.0,
+          "short_label": "进行曲变奏",
+          "measure": "80 (+1)"
+        },
+        {
+          "label": "回转过渡",
+          "start_q": 131.0,
+          "end_q": 147.0,
+          "short_label": "过渡",
+          "measure": "88"
+        }
+      ]
+    },
+    {
+      "label": "第二轮变奏",
+      "start_q": 147.0,
+      "end_q": 249.0,
+      "short_label": "第二轮变奏",
+      "children": [
+        {
+          "label": "第一主题变奏",
+          "start_q": 147.0,
+          "end_q": 184.5,
+          "short_label": "第一主题",
+          "measure": "98 (+1)"
+        },
+        {
+          "label": "第一插部",
+          "start_q": 184.5,
+          "end_q": 220.5,
+          "short_label": "第一插部",
+          "measure": "123 (+1)"
+        },
+        {
+          "label": "进行曲回归",
+          "start_q": 220.5,
+          "end_q": 235.5,
+          "short_label": "进行曲回归",
+          "measure": "147 (+1)"
+        },
+        {
+          "label": "过渡",
+          "start_q": 235.5,
+          "end_q": 249.0,
+          "short_label": "过渡",
+          "measure": "157 (+1)"
+        }
+      ]
+    },
+    {
+      "label": "第一主题回归",
+      "start_q": 249.0,
+      "end_q": 306.0,
+      "short_label": "主题回归",
+      "children": [
+        {
+          "label": "降 A 小调变奏",
+          "start_q": 249.0,
+          "end_q": 264.0,
+          "short_label": "降 A 小调变奏",
+          "measure": "166 (+1)"
+        },
+        {
+          "label": "第二插部",
+          "start_q": 264.0,
+          "end_q": 276.5,
+          "short_label": "第二插部",
+          "measure": "176 (+1)"
+        },
+        {
+          "label": "降 A 大调回归",
+          "start_q": 276.5,
+          "end_q": 306.0,
+          "short_label": "降 A 大调回归",
+          "measure": "185"
+        }
+      ]
+    },
+    {
+      "label": "尾声",
+      "start_q": 306.0,
+      "end_q": 370.5,
+      "short_label": "尾声",
+      "children": [
+        {
+          "label": "加速段",
+          "start_q": 306.0,
+          "end_q": 326.5,
+          "short_label": "加速段",
+          "measure": "204 (+1)"
+        },
+        {
+          "label": "原速回归",
+          "start_q": 326.5,
+          "end_q": 343.5,
+          "short_label": "原速回归",
+          "measure": "218 (+0.5)"
+        },
+        {
+          "label": "第一主题与收束",
+          "start_q": 343.5,
+          "end_q": 370.5,
+          "short_label": "收束",
+          "measure": "229 (+1)"
+        }
+      ]
+    }
+  ],
+  "cohort_sections": [
+    {
+      "start_q": 0.0,
+      "end_q": 3.5
+    },
+    {
+      "start_q": 3.5,
+      "end_q": 8.0
+    },
+    {
+      "start_q": 8.0,
+      "end_q": 11.0
+    },
+    {
+      "start_q": 11.0,
+      "end_q": 15.5
+    },
+    {
+      "start_q": 15.5,
+      "end_q": 18.5
+    },
+    {
+      "start_q": 18.5,
+      "end_q": 23.0
+    },
+    {
+      "start_q": 23.0,
+      "end_q": 26.0
+    },
+    {
+      "start_q": 26.0,
+      "end_q": 29.0
+    },
+    {
+      "start_q": 29.0,
+      "end_q": 33.0
+    },
+    {
+      "start_q": 33.0,
+      "end_q": 36.5
+    },
+    {
+      "start_q": 36.5,
+      "end_q": 39.5
+    },
+    {
+      "start_q": 39.5,
+      "end_q": 42.5
+    },
+    {
+      "start_q": 42.5,
+      "end_q": 46.5
+    },
+    {
+      "start_q": 46.5,
+      "end_q": 50.0
+    },
+    {
+      "start_q": 50.0,
+      "end_q": 54.5
+    },
+    {
+      "start_q": 54.5,
+      "end_q": 57.5
+    },
+    {
+      "start_q": 57.5,
+      "end_q": 62.0
+    },
+    {
+      "start_q": 62.0,
+      "end_q": 65.0
+    },
+    {
+      "start_q": 65.0,
+      "end_q": 69.5
+    },
+    {
+      "start_q": 69.5,
+      "end_q": 73.5
+    },
+    {
+      "start_q": 73.5,
+      "end_q": 78.5
+    },
+    {
+      "start_q": 78.5,
+      "end_q": 83.0
+    },
+    {
+      "start_q": 83.0,
+      "end_q": 87.5
+    },
+    {
+      "start_q": 87.5,
+      "end_q": 92.0
+    },
+    {
+      "start_q": 92.0,
+      "end_q": 95.0
+    },
+    {
+      "start_q": 95.0,
+      "end_q": 99.5
+    },
+    {
+      "start_q": 99.5,
+      "end_q": 102.5
+    },
+    {
+      "start_q": 102.5,
+      "end_q": 106.5
+    },
+    {
+      "start_q": 106.5,
+      "end_q": 111.5
+    },
+    {
+      "start_q": 111.5,
+      "end_q": 116.0
+    },
+    {
+      "start_q": 116.0,
+      "end_q": 120.0
+    },
+    {
+      "start_q": 120.0,
+      "end_q": 123.5
+    },
+    {
+      "start_q": 123.5,
+      "end_q": 128.0
+    },
+    {
+      "start_q": 128.0,
+      "end_q": 131.0
+    },
+    {
+      "start_q": 131.0,
+      "end_q": 135.5
+    },
+    {
+      "start_q": 135.5,
+      "end_q": 138.5
+    },
+    {
+      "start_q": 138.5,
+      "end_q": 143.0
+    },
+    {
+      "start_q": 143.0,
+      "end_q": 147.0
+    },
+    {
+      "start_q": 147.0,
+      "end_q": 152.0
+    },
+    {
+      "start_q": 152.0,
+      "end_q": 156.5
+    },
+    {
+      "start_q": 156.5,
+      "end_q": 161.0
+    },
+    {
+      "start_q": 161.0,
+      "end_q": 165.5
+    },
+    {
+      "start_q": 165.5,
+      "end_q": 170.0
+    },
+    {
+      "start_q": 170.0,
+      "end_q": 174.5
+    },
+    {
+      "start_q": 174.5,
+      "end_q": 179.0
+    },
+    {
+      "start_q": 179.0,
+      "end_q": 183.5
+    },
+    {
+      "start_q": 183.5,
+      "end_q": 184.5
+    },
+    {
+      "start_q": 184.5,
+      "end_q": 188.0
+    },
+    {
+      "start_q": 188.0,
+      "end_q": 192.5
+    },
+    {
+      "start_q": 192.5,
+      "end_q": 197.0
+    },
+    {
+      "start_q": 197.0,
+      "end_q": 201.5
+    },
+    {
+      "start_q": 201.5,
+      "end_q": 206.0
+    },
+    {
+      "start_q": 206.0,
+      "end_q": 210.5
+    },
+    {
+      "start_q": 210.5,
+      "end_q": 215.0
+    },
+    {
+      "start_q": 215.0,
+      "end_q": 220.5
+    },
+    {
+      "start_q": 220.5,
+      "end_q": 225.5
+    },
+    {
+      "start_q": 225.5,
+      "end_q": 230.0
+    },
+    {
+      "start_q": 230.0,
+      "end_q": 235.5
+    },
+    {
+      "start_q": 235.5,
+      "end_q": 239.0
+    },
+    {
+      "start_q": 239.0,
+      "end_q": 245.0
+    },
+    {
+      "start_q": 245.0,
+      "end_q": 249.0
+    },
+    {
+      "start_q": 249.0,
+      "end_q": 254.0
+    },
+    {
+      "start_q": 254.0,
+      "end_q": 258.5
+    },
+    {
+      "start_q": 258.5,
+      "end_q": 264.0
+    },
+    {
+      "start_q": 264.0,
+      "end_q": 267.5
+    },
+    {
+      "start_q": 267.5,
+      "end_q": 272.0
+    },
+    {
+      "start_q": 272.0,
+      "end_q": 276.5
+    },
+    {
+      "start_q": 276.5,
+      "end_q": 281.0
+    },
+    {
+      "start_q": 281.0,
+      "end_q": 285.5
+    },
+    {
+      "start_q": 285.5,
+      "end_q": 291.5
+    },
+    {
+      "start_q": 291.5,
+      "end_q": 294.5
+    },
+    {
+      "start_q": 294.5,
+      "end_q": 299.0
+    },
+    {
+      "start_q": 299.0,
+      "end_q": 302.0
+    },
+    {
+      "start_q": 302.0,
+      "end_q": 306.0
+    },
+    {
+      "start_q": 306.0,
+      "end_q": 312.5
+    },
+    {
+      "start_q": 312.5,
+      "end_q": 320.0
+    },
+    {
+      "start_q": 320.0,
+      "end_q": 326.5
+    },
+    {
+      "start_q": 326.5,
+      "end_q": 330.5
+    },
+    {
+      "start_q": 330.5,
+      "end_q": 333.5
+    },
+    {
+      "start_q": 333.5,
+      "end_q": 338.0
+    },
+    {
+      "start_q": 338.0,
+      "end_q": 341.0
+    },
+    {
+      "start_q": 341.0,
+      "end_q": 343.5
+    },
+    {
+      "start_q": 343.5,
+      "end_q": 347.0
+    },
+    {
+      "start_q": 347.0,
+      "end_q": 351.5
+    },
+    {
+      "start_q": 351.5,
+      "end_q": 356.0
+    },
+    {
+      "start_q": 356.0,
+      "end_q": 360.5
+    },
+    {
+      "start_q": 360.5,
+      "end_q": 366.5
+    },
+    {
+      "start_q": 366.5,
+      "end_q": 369.5
+    },
+    {
+      "start_q": 369.5,
+      "end_q": 370.5
+    }
+  ],
+  "source": "research/form-12.md",
+  "printed_numbering": "scholarly measure numbering; performed anacrusis and alternate endings included",
+  "staff_families": [
+    [
+      "P1:1",
+      "P2:1",
+      "P3:1",
+      "P4:1",
+      "P5:1",
+      "P6:1",
+      "P7:1",
+      "P8:1"
+    ],
+    [
+      "P9:1",
+      "P10:1",
+      "P11:1",
+      "P12:1"
+    ],
+    [
+      "P13:1"
+    ],
+    [
+      "P14:1",
+      "P15:1",
+      "P16:1",
+      "P17:1",
+      "P18:1"
+    ]
+  ]
+}

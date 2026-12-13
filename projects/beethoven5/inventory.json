@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": ".score-sync/m1/audio.json",
+      "archive_path": "snapshot/m1/audio.json",
+      "compressed": false,
+      "sha256": "ec25e067b5cffe4731afb35ccb13b71aa13c0d889727e6fd15625eea4eb1cdbd",
+      "bytes": 104
+    },
+    {
+      "path": ".score-sync/m1/alignment.json",
+      "archive_path": "snapshot/m1/alignment.json.gz",
+      "compressed": true,
+      "sha256": "a6ebb3f16a222a60d8710d50dfd8ede3ff0514884a65db901efd7faba46a77e2",
+      "bytes": 4453685
+    },
+    {
+      "path": ".score-sync/m1/staff-signatures.json",
+      "archive_path": "snapshot/m1/staff-signatures.json",
+      "compressed": false,
+      "sha256": "1e2add6233246a1843493f7b42db0547e5d85d495abf36c84f5ff56cd40d29f3",
+      "bytes": 26340
+    },
+    {
+      "path": ".score-sync/m1/score-locators.json",
+      "archive_path": "snapshot/m1/score-locators.json",
+      "compressed": false,
+      "sha256": "6ad9c0088f15c40f2e6398f9bd938008f710314c3f7d941afdf7db56c5550db0",
+      "bytes": 19444
+    },
+    {
+      "path": ".score-sync/m1/score.json",
+      "archive_path": "snapshot/m1/score.json.gz",
+      "compressed": true,
+      "sha256": "7e824e04661ee5c79c31d54b1c89f33817028764191f6a13b7f8c2a05229ffec",
+      "bytes": 10353488
+    },
+    {
+      "path": ".score-sync/m1/geometry.json",
+      "archive_path": "snapshot/m1/geometry.json.gz",
+      "compressed": true,
+      "sha256": "508a390520ad607a4bc92347cafdd5934b76b21b7248d95fc427527173d4760e",
+      "bytes": 5096799
+    },
+    {
+      "path": ".score-sync/m1/staff-ink.json",
+      "archive_path": "snapshot/m1/staff-ink.json.gz",
+      "compressed": true,
+      "sha256": "54202b632d92e02f17524eb02c3e6e51dc5a514eb87d487b7029db30c5cb1d14",
+      "bytes": 3065762
+    },
+    {
+      "path": ".score-sync/m1/structure.json",
+      "archive_path": "snapshot/m1/structure.json",
+      "compressed": false,
+      "sha256": "d79e35a7437e7e9206eac3fce759780a3fc4a046fbe47cd1a11205fa15d1e149",
+      "bytes": 10555
+    },
+    {
+      "path": ".score-sync/m1/labels.json",
+      "archive_path": "snapshot/m1/labels.json",
+      "compressed": false,
+      "sha256": "fd54fdf12edde3f8b5589734e9a56a76192eb2b73ec4b1fc87f0f6fa477643f1",
+      "bytes": 440
+    },
+    {
+      "path": ".score-sync/m1/materials.json",
+      "archive_path": "snapshot/m1/materials.json",
+      "compressed": false,
+      "sha256": "2aabb23a792b3c27ff36621d8a1d5e60682347c17ae3ae1312e53646d2207909",
+      "bytes": 23
+    },
+    {
+      "path": ".score-sync/m1/score.svg",
+      "archive_path": "snapshot/m1/score.svg.gz",
+      "compressed": true,
+      "sha256": "cc6525ddd86bc6c20274474106149cf1e70a5759fb5719b2fbc49a73d8715b84",
+      "bytes": 16323173
+    },
+    {
+      "path": ".score-sync/m2/audio.json",
+      "archive_path": "snapshot/m2/audio.json",
+      "compressed": false,
+      "sha256": "aa620ef44c49be405fa23a3c6079218cdb0b75f01037aa7d2a5005f01cf97044",
+      "bytes": 104
+    },
+    {
+      "path": ".score-sync/m2/alignment.json",
+      "archive_path": "snapshot/m2/alignment.json.gz",
+      "compressed": true,
+      "sha256": "e18b90dcc5d6d47e13cd905d23db0c8b3b4f8f46b891ef662c7876a25088e2b0",
+      "bytes": 2589579
+    },
+    {
+      "path": ".score-sync/m2/staff-signatures.json",
+      "archive_path": "snapshot/m2/staff-signatures.json",
+      "compressed": false,
+      "sha256": "5d63c1ab78081a350707560cd97aec4618bada04b68e41d229dbe9f5a2a7afd1",
+      "bytes": 14640
+    },
+    {
+      "path": ".score-sync/m2/score-locators.json",
+      "archive_path": "snapshot/m2/score-locators.json",
+      "compressed": false,
+      "sha256": "fd04134dc641e9c7019bfefd5703948800ff17673d0a9c872f622b37096bb5ac",
+      "bytes": 8028
+    },
+    {
+      "path": ".score-sync/m2/score.json",
+      "archive_path": "snapshot/m2/score.json.gz",
+      "compressed": true,
+      "sha256": "f3b4dfbaaeebdec912c5946e504852f853b033c382738f54076bde3b79dec648",
+      "bytes": 5652733
+    },
+    {
+      "path": ".score-sync/m2/geometry.json",
+      "archive_path": "snapshot/m2/geometry.json.gz",
+      "compressed": true,
+      "sha256": "b742fb251d35b4f4bae4e469ad5b251fa169446b1fa5c76ce0145b5e3d7da0ce",
+      "bytes": 2846361
+    },
+    {
+      "path": ".score-sync/m2/staff-ink.json",
+      "archive_path": "snapshot/m2/staff-ink.json.gz",
+      "compressed": true,
+      "sha256": "51811c0b98cd808e4bffddb4420542908f0641ea65c980e6a7133103ad8c3cad",
+      "bytes": 1603933
+    },
+    {
+      "path": ".score-sync/m2/structure.json",
+      "archive_path": "snapshot/m2/structure.json",
+      "compressed": false,
+      "sha256": "33318aface64dacf0323a70c396621ece5e6d58d8bd18d3adba9eb5462ace7b9",
+      "bytes": 9717
+    },
+    {
+      "path": ".score-sync/m2/labels.json",
+      "archive_path": "snapshot/m2/labels.json",
+      "compressed": false,
+      "sha256": "fd54fdf12edde3f8b5589734e9a56a76192eb2b73ec4b1fc87f0f6fa477643f1",
+      "bytes": 440
+    },
+    {
+      "path": ".score-sync/m2/materials.json",
+      "archive_path": "snapshot/m2/materials.json",
+      "compressed": false,
+      "sha256": "2aabb23a792b3c27ff36621d8a1d5e60682347c17ae3ae1312e53646d2207909",
+      "bytes": 23
+    },
+    {
+      "path": ".score-sync/m2/score.svg",
+      "archive_path": "snapshot/m2/score.svg.gz",
+      "compressed": true,
+      "sha256": "783d4a2a5a250e41bf4f4650b34755f00c5c4c854a985107f958a46496e70e85",
+      "bytes": 9161482
+    },
+    {
+      "path": ".score-sync/m34/audio.json",
+      "archive_path": "snapshot/m34/audio.json",
+      "compressed": false,
+      "sha256": "338167354a4fee7e6b92ff08243765e8d6653ff0c8730f965e0a8be513dc19bd",
+      "bytes": 104
+    },
+    {
+      "path": ".score-sync/m34/alignment.json",
+      "archive_path": "snapshot/m34/alignment.json.gz",
+      "compressed": true,
+      "sha256": "cbf84717cc5d636e7c45a20c9efeb10d122f1b96883a87b4c228accf018c5d8c",
+      "bytes": 10455969
+    },
+    {
+      "path": ".score-sync/m34/staff-signatures.json",
+      "archive_path": "snapshot/m34/staff-signatures.json",
+      "compressed": false,
+      "sha256": "21bcd6a6dd642873c5e2c29b8aec99901081453e57ec9c8bc2fa633371dab777",
+      "bytes": 34420
+    },
+    {
+      "path": ".score-sync/m34/score-locators.json",
+      "archive_path": "snapshot/m34/score-locators.json",
+      "compressed": false,
+      "sha256": "f3616c39d77a63e5bf6859ff988e2fed6c915b37313507b648db9f3e0d332ab5",
+      "bytes": 25742
+    },
+    {
+      "path": ".score-sync/m34/score.json",
+      "archive_path": "snapshot/m34/score.json.gz",
+      "compressed": true,
+      "sha256": "b74095c8c7a904aa5211b11df3f61aa818c0d6a8a06eced3b926873bdceb20c9",
+      "bytes": 24436846
+    },
+    {
+      "path": ".score-sync/m34/geometry.json",
+      "archive_path": "snapshot/m34/geometry.json.gz",
+      "compressed": true,
+      "sha256": "f84a9e0f2956f9db7f04dd82498f77f10fb3669d2853a5e935ce2f126d5d0f74",
+      "bytes": 11419573
+    },
+    {
+      "path": ".score-sync/m34/staff-ink.json",
+      "archive_path": "snapshot/m34/staff-ink.json.gz",
+      "compressed": true,
+      "sha256": "6a197208d2637736307d0536586a0ce9d53318cb5f5093e300314018e700dc83",
+      "bytes": 6212443
+    },
+    {
+      "path": ".score-sync/m34/structure.json",
+      "archive_path": "snapshot/m34/structure.json",
+      "compressed": false,
+      "sha256": "eb8e03a6331e24af240e6c1ef5b7cfc73414a5fd25c66a9de69824f2fad1d3e3",
+      "bytes": 16035
+    },
+    {
+      "path": ".score-sync/m34/labels.json",
+      "archive_path": "snapshot/m34/labels.json",
+      "compressed": false,
+      "sha256": "ee608ff07d906e24adf1ad72938f73c11afefb4b89691dd6c2d6d6ab86bd4eb2",
+      "bytes": 572
+    },
+    {
+      "path": ".score-sync/m34/materials.json",
+      "archive_path": "snapshot/m34/materials.json",
+      "compressed": false,
+      "sha256": "2aabb23a792b3c27ff36621d8a1d5e60682347c17ae3ae1312e53646d2207909",
+      "bytes": 23
+    },
+    {
+      "path": ".score-sync/m34/score.svg",
+      "archive_path": "snapshot/m34/score.svg.gz",
+      "compressed": true,
+      "sha256": "0921e950c41b8aae50eef48d1e814140ebf80dea0a02d63caa7b4884764668f4",
+      "bytes": 33586966
+    }
+  ]
+}
