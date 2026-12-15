@@ -1,0 +1,203 @@
+{
+  "sections": [
+    {
+      "label": "谐谑曲",
+      "start_q": 0.0,
+      "end_q": 499.0,
+      "children": [
+        {
+          "label": "弦乐与双簧管",
+          "start_q": 0.0,
+          "end_q": 91.0
+        },
+        {
+          "label": "动机展开",
+          "start_q": 91.0,
+          "end_q": 217.0
+        },
+        {
+          "label": "低弦重起",
+          "start_q": 217.0,
+          "end_q": 277.0
+        },
+        {
+          "label": "主部全奏",
+          "start_q": 277.0,
+          "end_q": 343.0
+        },
+        {
+          "label": "下行琶音",
+          "start_q": 343.0,
+          "end_q": 379.0
+        },
+        {
+          "label": "管弦应答",
+          "start_q": 379.0,
+          "end_q": 427.0
+        },
+        {
+          "label": "结束句",
+          "start_q": 427.0,
+          "end_q": 499.0
+        }
+      ]
+    },
+    {
+      "label": "谐谑曲反复",
+      "start_q": 499.0,
+      "end_q": 906.0,
+      "children": [
+        {
+          "label": "动机展开",
+          "start_q": 499.0,
+          "end_q": 625.0
+        },
+        {
+          "label": "低弦重起",
+          "start_q": 625.0,
+          "end_q": 685.0
+        },
+        {
+          "label": "主部全奏",
+          "start_q": 685.0,
+          "end_q": 751.0
+        },
+        {
+          "label": "下行琶音",
+          "start_q": 751.0,
+          "end_q": 787.0
+        },
+        {
+          "label": "管弦应答",
+          "start_q": 787.0,
+          "end_q": 835.0
+        },
+        {
+          "label": "结束句",
+          "start_q": 835.0,
+          "end_q": 906.0
+        }
+      ]
+    },
+    {
+      "label": "三声中部",
+      "start_q": 906.0,
+      "end_q": 1189.0,
+      "children": [
+        {
+          "label": "三支圆号",
+          "start_q": 906.0,
+          "end_q": 1003.0
+        },
+        {
+          "label": "全奏应答",
+          "start_q": 1003.0,
+          "end_q": 1026.0
+        },
+        {
+          "label": "木管连奏",
+          "start_q": 1026.0,
+          "end_q": 1080.0
+        },
+        {
+          "label": "圆号回归",
+          "start_q": 1080.0,
+          "end_q": 1126.0
+        },
+        {
+          "label": "弦乐与圆号",
+          "start_q": 1126.0,
+          "end_q": 1189.0
+        }
+      ]
+    },
+    {
+      "label": "中部反复",
+      "start_q": 1189.0,
+      "end_q": 1368.0,
+      "children": [
+        {
+          "label": "全奏应答",
+          "start_q": 1189.0,
+          "end_q": 1212.0
+        },
+        {
+          "label": "木管连奏",
+          "start_q": 1212.0,
+          "end_q": 1266.0
+        },
+        {
+          "label": "圆号回归",
+          "start_q": 1266.0,
+          "end_q": 1312.0
+        },
+        {
+          "label": "弦乐与圆号",
+          "start_q": 1312.0,
+          "end_q": 1368.0
+        }
+      ]
+    },
+    {
+      "label": "谐谑曲再现",
+      "start_q": 1368.0,
+      "end_q": 1865.0,
+      "children": [
+        {
+          "label": "弦乐与双簧管",
+          "start_q": 1368.0,
+          "end_q": 1459.0
+        },
+        {
+          "label": "动机展开",
+          "start_q": 1459.0,
+          "end_q": 1585.0
+        },
+        {
+          "label": "低弦重起",
+          "start_q": 1585.0,
+          "end_q": 1645.0
+        },
+        {
+          "label": "主部全奏",
+          "start_q": 1645.0,
+          "end_q": 1711.0
+        },
+        {
+          "label": "下行琶音",
+          "start_q": 1711.0,
+          "end_q": 1751.0
+        },
+        {
+          "label": "管弦应答",
+          "start_q": 1751.0,
+          "end_q": 1799.0
+        },
+        {
+          "label": "结束句",
+          "start_q": 1799.0,
+          "end_q": 1865.0
+        }
+      ]
+    },
+    {
+      "label": "尾声",
+      "start_q": 1865.0,
+      "end_q": 1925.0,
+      "children": [
+        {
+          "label": "定音鼓",
+          "start_q": 1865.0,
+          "end_q": 1901.0
+        },
+        {
+          "label": "全奏收束",
+          "start_q": 1901.0,
+          "end_q": 1925.0
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "references": "research/form.md"
+}

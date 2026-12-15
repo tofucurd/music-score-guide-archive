@@ -128,9 +128,9 @@ def covers(name):
 
 def main():
  transplants=('recording-transplant/beethoven9-m1','recording-transplant/beethoven9-m4')
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('action',choices=['restore','prepare-audio','render','covers','show-inputs']);p.add_argument('project',choices=['beethoven5','beethoven7','beethoven9','mahler9','mahler9-mvt4-illustration','beethoven-grosse-fuge',*transplants]);p.add_argument('--sources',type=Path);p.add_argument('--workers',type=int,choices=range(1,8),help='Defaults to 5 for the tempo transplant and 1 for score projects')
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('action',choices=['restore','prepare-audio','render','covers','show-inputs']);p.add_argument('project',choices=['beethoven3','beethoven5','beethoven7','beethoven9','mahler9','mahler9-mvt4-illustration','beethoven-grosse-fuge',*transplants]);p.add_argument('--sources',type=Path);p.add_argument('--workers',type=int,choices=range(1,8),help='Defaults to 5 for the tempo transplant and 1 for score projects')
  a=p.parse_args()
- if a.project in ('beethoven5','mahler9-mvt4-illustration','beethoven-grosse-fuge',*transplants):
+ if a.project in ('beethoven3','beethoven5','mahler9-mvt4-illustration','beethoven-grosse-fuge',*transplants):
   if a.workers is None:a.workers=5 if a.project in transplants else 1
   command=[sys.executable,str(ROOT/'projects'/a.project/'archive.py'),a.action,'--workers',str(a.workers)]
   if a.sources is not None:command+=['--sources',str(a.sources.resolve())]

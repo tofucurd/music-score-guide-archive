@@ -1,0 +1,124 @@
+{
+  "sections": [
+    {
+      "label": "主题与初次变奏",
+      "start_q": 0.0,
+      "end_q": 296.0,
+      "children": [
+        {
+          "label": "引子",
+          "start_q": 0.0,
+          "end_q": 22.0
+        },
+        {
+          "label": "主题低音",
+          "start_q": 22.0,
+          "end_q": 86.0
+        },
+        {
+          "label": "三声部变奏",
+          "start_q": 86.0,
+          "end_q": 149.5
+        },
+        {
+          "label": "四声部变奏",
+          "start_q": 149.5,
+          "end_q": 213.5
+        },
+        {
+          "label": "对舞曲旋律",
+          "start_q": 213.5,
+          "end_q": 276.5
+        },
+        {
+          "label": "转调连接",
+          "start_q": 276.5,
+          "end_q": 296.0
+        }
+      ]
+    },
+    {
+      "label": "赋格与自由变奏",
+      "start_q": 296.0,
+      "end_q": 759.5,
+      "children": [
+        {
+          "label": "第一赋格",
+          "start_q": 296.0,
+          "end_q": 412.0
+        },
+        {
+          "label": "长笛与弦乐",
+          "start_q": 412.0,
+          "end_q": 484.0
+        },
+        {
+          "label": "小调进行曲",
+          "start_q": 484.0,
+          "end_q": 577.5
+        },
+        {
+          "label": "对舞曲回归",
+          "start_q": 577.5,
+          "end_q": 616.0
+        },
+        {
+          "label": "第二赋格",
+          "start_q": 616.0,
+          "end_q": 690.0
+        },
+        {
+          "label": "全奏扩展",
+          "start_q": 690.0,
+          "end_q": 759.5
+        }
+      ]
+    },
+    {
+      "label": "行板变奏",
+      "start_q": 759.5,
+      "end_q": 924.0,
+      "children": [
+        {
+          "label": "木管赞歌",
+          "start_q": 759.5,
+          "end_q": 823.5
+        },
+        {
+          "label": "全奏赞歌",
+          "start_q": 823.5,
+          "end_q": 855.0
+        },
+        {
+          "label": "旋律变形",
+          "start_q": 855.0,
+          "end_q": 902.0
+        },
+        {
+          "label": "持续低音",
+          "start_q": 902.0,
+          "end_q": 924.0
+        }
+      ]
+    },
+    {
+      "label": "尾声",
+      "start_q": 924.0,
+      "end_q": 1010.0,
+      "children": [
+        {
+          "label": "急板回响",
+          "start_q": 924.0,
+          "end_q": 948.0
+        },
+        {
+          "label": "终止扩充",
+          "start_q": 948.0,
+          "end_q": 1010.0
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "references": "research/form.md"
+}

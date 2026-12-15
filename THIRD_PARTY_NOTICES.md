@@ -39,3 +39,9 @@ Rubber Band、libsndfile、FFmpeg、PyAV、librsvg 和 ImageMagick 均由使用�
 谱源为 [OpenScore Orchestra 在 Hauptstimme 的固定版本](https://github.com/MarkGotham/Hauptstimme/tree/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.5%2C_Op.67)，底本为 IMSLP #575952。上游将乐谱标为 CC0 1.0，分析标注另列 CC BY-SA。冻结谱面移除了分析歌词，未打包上游标注数据库或原始 MusicXML。四份源谱的下载地址和指纹见[贝五来源记录](projects/beethoven5/sources.json)。
 
 刻谱 SVG 使用 [Verovio 的 Leipzig 音乐字体](https://github.com/rism-digital/verovio/blob/develop/fonts/README.md)，附 [SIL Open Font License 1.1](projects/beethoven5/LEIPZIG-OFL.txt)。RIAS 录音由使用者自行提供，本仓库不提供录音或由其制作的媒体。
+
+## 贝多芬第三交响曲《英雄》
+
+谱源为 [OpenScore Orchestra 在 Hauptstimme 的固定版本](https://github.com/MarkGotham/Hauptstimme/tree/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.3%2C_Op.55)。上游将乐谱标为 CC0 1.0，分析标注另列 CC BY-SA。此处冻结的谱面隐藏分析歌词，未打包上游标注数据库或原始 MusicXML。各乐章链接和指纹见[贝三来源记录](projects/beethoven3/sources.json)。
+
+刻谱 SVG 使用 [Verovio 的 Leipzig 音乐字体](https://github.com/rism-digital/verovio/blob/develop/fonts/README.md)，附 [SIL Open Font License 1.1](projects/beethoven3/LEIPZIG-OFL.txt)。终乐章材料关系参考 [Richard Atkinson 的分析](https://www.youtube.com/watch?v=8vZ1I122JNo)。参考片、字幕与 [Pristine Audio PASC488](https://www.pristineclassical.com/products/pasc488) 的录音不随仓库分发。

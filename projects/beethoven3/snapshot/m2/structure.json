@@ -1,0 +1,156 @@
+{
+  "sections": [
+    {
+      "label": "葬礼进行曲",
+      "start_q": 0.0,
+      "end_q": 136.5,
+      "children": [
+        {
+          "label": "小提琴主奏",
+          "start_q": 0.0,
+          "end_q": 16.0
+        },
+        {
+          "label": "双簧管接奏",
+          "start_q": 16.0,
+          "end_q": 32.0
+        },
+        {
+          "label": "降 E 大调副题",
+          "start_q": 32.0,
+          "end_q": 60.0
+        },
+        {
+          "label": "进行曲回返",
+          "start_q": 60.0,
+          "end_q": 72.0
+        },
+        {
+          "label": "副题应答",
+          "start_q": 72.0,
+          "end_q": 100.0
+        },
+        {
+          "label": "进行曲合奏",
+          "start_q": 100.0,
+          "end_q": 110.5
+        },
+        {
+          "label": "终止与过渡",
+          "start_q": 110.5,
+          "end_q": 136.5
+        }
+      ]
+    },
+    {
+      "label": "C 大调中段",
+      "start_q": 136.5,
+      "end_q": 208.0,
+      "children": [
+        {
+          "label": "双簧管新题",
+          "start_q": 136.5,
+          "end_q": 158.5
+        },
+        {
+          "label": "连接句",
+          "start_q": 158.5,
+          "end_q": 178.5
+        },
+        {
+          "label": "新题回归",
+          "start_q": 178.5,
+          "end_q": 200.5
+        },
+        {
+          "label": "转回小调",
+          "start_q": 200.5,
+          "end_q": 208.0
+        }
+      ]
+    },
+    {
+      "label": "主题回返与赋格",
+      "start_q": 208.0,
+      "end_q": 344.5,
+      "children": [
+        {
+          "label": "进行曲短暂回返",
+          "start_q": 208.0,
+          "end_q": 226.5
+        },
+        {
+          "label": "赋格呈示",
+          "start_q": 226.5,
+          "end_q": 258.5
+        },
+        {
+          "label": "赋格全奏",
+          "start_q": 258.5,
+          "end_q": 288.5
+        },
+        {
+          "label": "三连音过渡",
+          "start_q": 288.5,
+          "end_q": 314.5
+        },
+        {
+          "label": "低弦与回转",
+          "start_q": 314.5,
+          "end_q": 344.5
+        }
+      ]
+    },
+    {
+      "label": "进行曲再现",
+      "start_q": 344.5,
+      "end_q": 416.5,
+      "children": [
+        {
+          "label": "木管主奏",
+          "start_q": 344.5,
+          "end_q": 360.5
+        },
+        {
+          "label": "副题再现",
+          "start_q": 360.5,
+          "end_q": 388.0
+        },
+        {
+          "label": "进行曲回返",
+          "start_q": 388.0,
+          "end_q": 398.5
+        },
+        {
+          "label": "终止扩充",
+          "start_q": 398.5,
+          "end_q": 416.5
+        }
+      ]
+    },
+    {
+      "label": "尾声",
+      "start_q": 416.5,
+      "end_q": 494.0,
+      "children": [
+        {
+          "label": "降 A 低音",
+          "start_q": 416.5,
+          "end_q": 444.5
+        },
+        {
+          "label": "低弦回忆",
+          "start_q": 444.5,
+          "end_q": 474.5
+        },
+        {
+          "label": "主题碎片",
+          "start_q": 474.5,
+          "end_q": 494.0
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "references": "research/form.md"
+}

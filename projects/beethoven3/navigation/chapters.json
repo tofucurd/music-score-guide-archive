@@ -1,0 +1,29 @@
+{
+  "sample_rate": 44100,
+  "chapters": [
+    {
+      "id": "m1",
+      "title": "I  Allegro con brio",
+      "start_sample": 0,
+      "end_sample": 41653626
+    },
+    {
+      "id": "m2",
+      "title": "II  Marcia funebre. Adagio assai",
+      "start_sample": 41653626,
+      "end_sample": 88694802
+    },
+    {
+      "id": "m3",
+      "title": "III  Scherzo. Allegro vivace",
+      "start_sample": 88694802,
+      "end_sample": 106518846
+    },
+    {
+      "id": "m4",
+      "title": "IV  Finale. Allegro molto",
+      "start_sample": 106518846,
+      "end_sample": 140041902
+    }
+  ]
+}

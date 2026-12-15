@@ -1,0 +1,7 @@
+{
+  "sample_rate": 44100,
+  "samples": 41555136,
+  "channels": 2,
+  "bits": 16,
+  "path": "audio.wav"
+}

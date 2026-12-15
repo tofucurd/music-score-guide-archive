@@ -1,0 +1,235 @@
+{
+  "m1": {
+    "edits": [
+      [
+        10,
+        151,
+        156,
+        "tie stop",
+        152
+      ],
+      [
+        11,
+        151,
+        156,
+        "tie stop",
+        152
+      ],
+      [
+        18,
+        151,
+        156,
+        "tie stop",
+        152
+      ],
+      [
+        19,
+        151,
+        156,
+        "tie stop",
+        152
+      ],
+      [
+        15,
+        151,
+        156,
+        "slur stop",
+        152
+      ],
+      [
+        4,
+        678,
+        679,
+        "tie across two intervening notes read as slur (inferred)"
+      ],
+      [
+        "all",
+        5,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        155,
+        "light-heavy",
+        "light-light"
+      ]
+    ],
+    "source_sha256": "0ccd03a36b5a37e7affe1eb0d6ad9b5e8cc26159a7a3e7a20e63f4af70ae50eb",
+    "performed_sha256": "da1c361b1a658d6d7c103a18fcd777bbfa4b0b4a3bcd2f10a6720beb92f797fb"
+  },
+  "m2": {
+    "edits": [],
+    "source_sha256": "35f77448c9d43e8ab5a234186ebd5dd5f9c759e87be61cc42b4604382285fb12",
+    "performed_sha256": "35f77448c9d43e8ab5a234186ebd5dd5f9c759e87be61cc42b4604382285fb12"
+  },
+  "m3": {
+    "edits": [
+      [
+        1,
+        92,
+        93,
+        "coincident dashes removed, words kept"
+      ],
+      [
+        3,
+        92,
+        93,
+        "coincident dashes removed, words kept"
+      ],
+      [
+        4,
+        92,
+        93,
+        "coincident dashes removed, words kept"
+      ],
+      [
+        5,
+        92,
+        93,
+        "coincident dashes removed, words kept"
+      ],
+      [
+        7,
+        92,
+        93,
+        "coincident dashes removed, words kept"
+      ],
+      [
+        8,
+        92,
+        93,
+        "coincident dashes removed, words kept"
+      ],
+      [
+        9,
+        259,
+        266,
+        "tie stop",
+        260
+      ],
+      [
+        9,
+        258,
+        266,
+        "diminuendo arrival at pp (inferred)",
+        260
+      ],
+      [
+        10,
+        259,
+        266,
+        "tie stop",
+        260
+      ],
+      [
+        10,
+        258,
+        266,
+        "diminuendo arrival at pp (inferred)",
+        260
+      ],
+      [
+        11,
+        259,
+        266,
+        "tie stop",
+        260
+      ],
+      [
+        11,
+        258,
+        266,
+        "diminuendo arrival at pp (inferred)",
+        260
+      ],
+      [
+        "all",
+        32,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        167,
+        "light-heavy",
+        "light-light"
+      ],
+      [
+        "all",
+        204,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        265,
+        "light-heavy",
+        "light-light"
+      ]
+    ],
+    "source_sha256": "b4491fc8e8c512c95272103d2051ed0ee966aa26abcb0dbfeb049e1421220677",
+    "performed_sha256": "aae8b1f11a7df1bcec3cf747c5988a5f5cd206f3e39f17c6779db2a3b73bd014"
+  },
+  "m4": {
+    "edits": [
+      [
+        15,
+        49,
+        53,
+        "slur stop",
+        52
+      ],
+      [
+        "all",
+        45,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        52,
+        "light-heavy",
+        "light-light"
+      ],
+      [
+        "all",
+        54,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        62,
+        "light-heavy",
+        "light-light"
+      ],
+      [
+        "all",
+        63,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        71,
+        "light-heavy",
+        "light-light"
+      ],
+      [
+        "all",
+        72,
+        "heavy-light",
+        "regular"
+      ],
+      [
+        "all",
+        80,
+        "light-heavy",
+        "light-light"
+      ]
+    ],
+    "source_sha256": "0513cf6ef1273d42a9eace0e09bb1b7871d9b744fa7839d9a4a3449ba975b4bb",
+    "performed_sha256": "a27a3818e60b2344b507482252f5b46d98a7203c7dcca177b83f05bc628f9a5f"
+  }
+}

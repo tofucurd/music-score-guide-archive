@@ -1,0 +1,21 @@
+{
+  "evidence": 303,
+  "notes": {
+    "bass": 1586,
+    "repetition": 139,
+    "counterpoint": 1713,
+    "turn": 56,
+    "chromatic": 23,
+    "dance": 1339,
+    "tail": 463,
+    "answer": 42,
+    "running": 386,
+    "suspended": 88
+  },
+  "rests": 441,
+  "ties_extended": 2,
+  "regions": 626,
+  "spanner_anchors": 1188,
+  "spanners_with_boundaries": 19,
+  "unused": []
+}

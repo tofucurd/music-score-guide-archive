@@ -1,0 +1,99 @@
+{
+  "work": {
+    "title": "第三交响曲",
+    "composer": "贝多芬",
+    "number": 3,
+    "opus": "Op.55",
+    "performer": "威廉 富特文格勒",
+    "ensemble": "维也纳爱乐乐团",
+    "recording": "1944-12-19/20"
+  },
+  "edition": "Pristine Audio PASC488, tracks 2–5",
+  "edition_url": "https://www.pristineclassical.com/products/pasc488",
+  "external_files": [
+    {
+      "kind": "audio",
+      "movement": "m1",
+      "track": 2,
+      "path": "materials/audio/PASC488-m1.flac",
+      "rate": 44100,
+      "channels": 2,
+      "bits": 16,
+      "samples": 41555136,
+      "sha256_s16le": "f84fb5026b6f4d02bdd2836cebd0147b1367deeee98840206573c7dfa139c71a"
+    },
+    {
+      "kind": "audio",
+      "movement": "m2",
+      "track": 3,
+      "path": "materials/audio/PASC488-m2.flac",
+      "rate": 44100,
+      "channels": 2,
+      "bits": 16,
+      "samples": 47041176,
+      "sha256_s16le": "e89453a0e6baed5fa791e484d9153e1c7850c7e22bc97375ed688e2c5c58c735"
+    },
+    {
+      "kind": "audio",
+      "movement": "m3",
+      "track": 4,
+      "path": "materials/audio/PASC488-m3.flac",
+      "rate": 44100,
+      "channels": 2,
+      "bits": 16,
+      "samples": 17824044,
+      "sha256_s16le": "b7cfe5ce66b4e27fd2d68a78eda253e9cbbf654c73294d5a1f2776cfbf5ea78a"
+    },
+    {
+      "kind": "audio",
+      "movement": "m4",
+      "track": 5,
+      "path": "materials/audio/PASC488-m4.flac",
+      "rate": 44100,
+      "channels": 2,
+      "bits": 16,
+      "samples": 33523056,
+      "sha256_s16le": "a59a4a5144dd0c56bc943bc74460de45a2301382d635d2668b9e3beb8655eee7"
+    }
+  ],
+  "score": {
+    "corpus": "OpenScore Orchestra, Hauptstimme",
+    "revision": "9309b15c44b8e1e8c5ebce5b88173a16f72dd243",
+    "rights": "Score: CC0 1.0 Universal. Separate analytical annotations are not included.",
+    "files": [
+      {
+        "movement": 1,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.3%2C_Op.55/1/Beethoven_Op.55_1.mxl",
+        "sha256": "0ccd03a36b5a37e7affe1eb0d6ad9b5e8cc26159a7a3e7a20e63f4af70ae50eb",
+        "source_measures": 695,
+        "played_slots": 691
+      },
+      {
+        "movement": 2,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.3%2C_Op.55/2/Beethoven_Op.55_2.mxl",
+        "sha256": "35f77448c9d43e8ab5a234186ebd5dd5f9c759e87be61cc42b4604382285fb12",
+        "source_measures": 248,
+        "played_slots": 248
+      },
+      {
+        "movement": 3,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.3%2C_Op.55/3/Beethoven_Op.55_3.mxl",
+        "sha256": "b4491fc8e8c512c95272103d2051ed0ee966aa26abcb0dbfeb049e1421220677",
+        "source_measures": 453,
+        "played_slots": 641
+      },
+      {
+        "movement": 4,
+        "url": "https://raw.githubusercontent.com/MarkGotham/Hauptstimme/9309b15c44b8e1e8c5ebce5b88173a16f72dd243/data/Beethoven%2C_Ludwig_van/Symphony_No.3%2C_Op.55/4/Beethoven_Op.55_4.mxl",
+        "sha256": "0513cf6ef1273d42a9eace0e09bb1b7871d9b744fa7839d9a4a3449ba975b4bb",
+        "source_measures": 479,
+        "played_slots": 512
+      }
+    ]
+  },
+  "reference": {
+    "url": "https://www.youtube.com/watch?v=8vZ1I122JNo",
+    "author": "Richard Atkinson",
+    "role": "Finale material relations only. No video input required."
+  }
+}

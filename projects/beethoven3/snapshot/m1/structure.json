@@ -1,0 +1,154 @@
+{
+  "sections": [
+    {
+      "label": "呈示部",
+      "start_q": 0.0,
+      "end_q": 453.0,
+      "children": [
+        {
+          "label": "主部主题",
+          "start_q": 0.0,
+          "end_q": 132.0
+        },
+        {
+          "label": "木管应答",
+          "start_q": 132.0,
+          "end_q": 168.0
+        },
+        {
+          "label": "副部第一主题",
+          "start_q": 168.0,
+          "end_q": 246.0
+        },
+        {
+          "label": "副部第二主题",
+          "start_q": 246.0,
+          "end_q": 324.0
+        },
+        {
+          "label": "重音移位",
+          "start_q": 324.0,
+          "end_q": 393.0
+        },
+        {
+          "label": "结束句",
+          "start_q": 393.0,
+          "end_q": 453.0
+        }
+      ]
+    },
+    {
+      "label": "展开部",
+      "start_q": 453.0,
+      "end_q": 1191.0,
+      "children": [
+        {
+          "label": "第二房与转调",
+          "start_q": 453.0,
+          "end_q": 531.0
+        },
+        {
+          "label": "主部动机展开",
+          "start_q": 531.0,
+          "end_q": 705.0
+        },
+        {
+          "label": "赋格段",
+          "start_q": 705.0,
+          "end_q": 741.0
+        },
+        {
+          "label": "错位重音",
+          "start_q": 741.0,
+          "end_q": 849.0
+        },
+        {
+          "label": "新主题",
+          "start_q": 849.0,
+          "end_q": 897.0
+        },
+        {
+          "label": "主部与新主题",
+          "start_q": 897.0,
+          "end_q": 1011.0
+        },
+        {
+          "label": "回归准备",
+          "start_q": 1011.0,
+          "end_q": 1191.0
+        }
+      ]
+    },
+    {
+      "label": "再现部",
+      "start_q": 1191.0,
+      "end_q": 1650.0,
+      "children": [
+        {
+          "label": "主部再现",
+          "start_q": 1191.0,
+          "end_q": 1341.0
+        },
+        {
+          "label": "木管应答",
+          "start_q": 1341.0,
+          "end_q": 1377.0
+        },
+        {
+          "label": "副部第一主题",
+          "start_q": 1377.0,
+          "end_q": 1455.0
+        },
+        {
+          "label": "副部第二主题",
+          "start_q": 1455.0,
+          "end_q": 1533.0
+        },
+        {
+          "label": "重音移位",
+          "start_q": 1533.0,
+          "end_q": 1602.0
+        },
+        {
+          "label": "结束句",
+          "start_q": 1602.0,
+          "end_q": 1650.0
+        }
+      ]
+    },
+    {
+      "label": "尾声",
+      "start_q": 1650.0,
+      "end_q": 2073.0,
+      "children": [
+        {
+          "label": "主部动机下移",
+          "start_q": 1650.0,
+          "end_q": 1740.0
+        },
+        {
+          "label": "新主题回归",
+          "start_q": 1740.0,
+          "end_q": 1839.0
+        },
+        {
+          "label": "属音铺垫",
+          "start_q": 1839.0,
+          "end_q": 1890.0
+        },
+        {
+          "label": "圆号主部主题",
+          "start_q": 1890.0,
+          "end_q": 1974.0
+        },
+        {
+          "label": "终止扩充",
+          "start_q": 1974.0,
+          "end_q": 2073.0
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "references": "research/form.md"
+}

@@ -1,0 +1,434 @@
+{
+  "font_size": 30,
+  "baseline_y": 80,
+  "color": "#778077",
+  "opacity": 0.84,
+  "left": 390,
+  "right": 3720,
+  "edge_fade_width": 50,
+  "items": [
+    {
+      "id": "locator-2-0-1",
+      "text": "1",
+      "performed_index": 2,
+      "source_index": 2,
+      "occurrence": 1,
+      "q": [
+        1,
+        2
+      ],
+      "native_x": 5779.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-10-0-1",
+      "text": "9",
+      "performed_index": 10,
+      "source_index": 10,
+      "occurrence": 1,
+      "q": [
+        33,
+        2
+      ],
+      "native_x": 32117.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-18-0-1",
+      "text": "17",
+      "performed_index": 18,
+      "source_index": 18,
+      "occurrence": 1,
+      "q": [
+        65,
+        2
+      ],
+      "native_x": 59549.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-26-0-1",
+      "text": "25",
+      "performed_index": 26,
+      "source_index": 26,
+      "occurrence": 1,
+      "q": [
+        97,
+        2
+      ],
+      "native_x": 77692.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-34-0-1",
+      "text": "33",
+      "performed_index": 34,
+      "source_index": 34,
+      "occurrence": 1,
+      "q": [
+        129,
+        2
+      ],
+      "native_x": 95536.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-42-0-1",
+      "text": "41",
+      "performed_index": 42,
+      "source_index": 42,
+      "occurrence": 1,
+      "q": [
+        161,
+        2
+      ],
+      "native_x": 121809.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-50-0-1",
+      "text": "49",
+      "performed_index": 50,
+      "source_index": 50,
+      "occurrence": 1,
+      "q": [
+        193,
+        2
+      ],
+      "native_x": 146744.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-58-0-1",
+      "text": "57",
+      "performed_index": 58,
+      "source_index": 58,
+      "occurrence": 1,
+      "q": [
+        225,
+        2
+      ],
+      "native_x": 174423.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-66-0-1",
+      "text": "65",
+      "performed_index": 66,
+      "source_index": 66,
+      "occurrence": 1,
+      "q": [
+        257,
+        2
+      ],
+      "native_x": 196131.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-74-0-1",
+      "text": "73",
+      "performed_index": 74,
+      "source_index": 74,
+      "occurrence": 1,
+      "q": [
+        289,
+        2
+      ],
+      "native_x": 221478.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-82-0-1",
+      "text": "81",
+      "performed_index": 82,
+      "source_index": 82,
+      "occurrence": 1,
+      "q": [
+        321,
+        2
+      ],
+      "native_x": 249889.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-90-0-1",
+      "text": "89",
+      "performed_index": 90,
+      "source_index": 90,
+      "occurrence": 1,
+      "q": [
+        353,
+        2
+      ],
+      "native_x": 285775.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-98-0-1",
+      "text": "97",
+      "performed_index": 98,
+      "source_index": 98,
+      "occurrence": 1,
+      "q": [
+        385,
+        2
+      ],
+      "native_x": 319491.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-106-0-1",
+      "text": "105",
+      "performed_index": 106,
+      "source_index": 106,
+      "occurrence": 1,
+      "q": [
+        417,
+        2
+      ],
+      "native_x": 340669.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-114-0-1",
+      "text": "113",
+      "performed_index": 114,
+      "source_index": 114,
+      "occurrence": 1,
+      "q": [
+        449,
+        2
+      ],
+      "native_x": 367271.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-122-0-1",
+      "text": "121",
+      "performed_index": 122,
+      "source_index": 122,
+      "occurrence": 1,
+      "q": [
+        481,
+        2
+      ],
+      "native_x": 391047.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-130-0-1",
+      "text": "129",
+      "performed_index": 130,
+      "source_index": 130,
+      "occurrence": 1,
+      "q": [
+        513,
+        2
+      ],
+      "native_x": 415862.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-138-0-1",
+      "text": "137",
+      "performed_index": 138,
+      "source_index": 138,
+      "occurrence": 1,
+      "q": [
+        545,
+        2
+      ],
+      "native_x": 439725.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-146-0-1",
+      "text": "145",
+      "performed_index": 146,
+      "source_index": 146,
+      "occurrence": 1,
+      "q": [
+        577,
+        2
+      ],
+      "native_x": 463153.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-154-0-1",
+      "text": "153",
+      "performed_index": 154,
+      "source_index": 154,
+      "occurrence": 1,
+      "q": [
+        609,
+        2
+      ],
+      "native_x": 489713.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-162-0-1",
+      "text": "161",
+      "performed_index": 162,
+      "source_index": 162,
+      "occurrence": 1,
+      "q": [
+        641,
+        2
+      ],
+      "native_x": 506482.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-170-0-1",
+      "text": "169",
+      "performed_index": 170,
+      "source_index": 170,
+      "occurrence": 1,
+      "q": [
+        673,
+        2
+      ],
+      "native_x": 542628.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-178-0-1",
+      "text": "177",
+      "performed_index": 178,
+      "source_index": 178,
+      "occurrence": 1,
+      "q": [
+        705,
+        2
+      ],
+      "native_x": 576803.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-186-0-1",
+      "text": "185",
+      "performed_index": 186,
+      "source_index": 186,
+      "occurrence": 1,
+      "q": [
+        737,
+        2
+      ],
+      "native_x": 603926.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-194-0-1",
+      "text": "193",
+      "performed_index": 194,
+      "source_index": 194,
+      "occurrence": 1,
+      "q": [
+        769,
+        2
+      ],
+      "native_x": 636668.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-202-0-1",
+      "text": "201",
+      "performed_index": 202,
+      "source_index": 202,
+      "occurrence": 1,
+      "q": [
+        801,
+        2
+      ],
+      "native_x": 682814.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-210-0-1",
+      "text": "209",
+      "performed_index": 210,
+      "source_index": 210,
+      "occurrence": 1,
+      "q": [
+        833,
+        2
+      ],
+      "native_x": 730734.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-218-0-1",
+      "text": "217",
+      "performed_index": 218,
+      "source_index": 218,
+      "occurrence": 1,
+      "q": [
+        865,
+        2
+      ],
+      "native_x": 749921.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-226-0-1",
+      "text": "225",
+      "performed_index": 226,
+      "source_index": 226,
+      "occurrence": 1,
+      "q": [
+        897,
+        2
+      ],
+      "native_x": 774564.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-234-0-1",
+      "text": "233",
+      "performed_index": 234,
+      "source_index": 234,
+      "occurrence": 1,
+      "q": [
+        929,
+        2
+      ],
+      "native_x": 793608.0,
+      "priority": 1
+    },
+    {
+      "id": "locator-242-0-1",
+      "text": "241",
+      "performed_index": 242,
+      "source_index": 242,
+      "occurrence": 1,
+      "q": [
+        961,
+        2
+      ],
+      "native_x": 819384.0,
+      "priority": 1
+    }
+  ],
+  "policy": {
+    "interval": 8,
+    "number_offset": 0,
+    "minimum_spacing": 120,
+    "source_rehearsals_only": true
+  },
+  "source_hashes": {
+    "score": {
+      "path": "score.json",
+      "sha256": "e47ff6b061ad2f757c26b0368869600caf3597ed13f6317e1b30f0d27ab47508"
+    },
+    "geometry": {
+      "path": "geometry.json",
+      "sha256": "7e26d2303091272c6fee9b4359cd91cd2564e2b1487314ac14d0667aa36805e7"
+    },
+    "alignment": {
+      "path": "alignment.json",
+      "sha256": "d0afd0443a7abc4b4e7ae1f049cd489d24d5c2d347e838fed06f6a4fc5bd22a9"
+    }
+  }
+}
